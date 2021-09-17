@@ -1,13 +1,17 @@
 ## 1. Hosting on Heroku
 * Site will be hosted on Heroku at a later date.
 ## 2. Servers
-* Users can create and join servers.
-* Servers contains both voice and text channels where users can enter.
+* Users can create and join servers
+* Servers contains both voice and text channels where users can enter
 ## 3. Channels within servers
 * Text channels contains messages from that server's users
-* Voice channels allow for groups of users to chat with voice.
-## 4. User Account Creation.
+* Voice channels allow for groups of users to chat with voice
+## 4. User Account Creation
 * User can sign up, sign in, and sign out
-* Users can create servers or join other's servers.
-* Server owners can manage their server's channels.
-* Users can join voice channels or post in text channels of servers they are members of.
+* Users can have optional profile picture limited to a certain file size
+* Users can create servers or join other's servers
+* Server owners can manage their server's channels
+* Users can join voice channels of servers they are members of
+## 5. Comments
+* Users can post comments to text channels of servers they belong to
+* Users can reply to others comments
