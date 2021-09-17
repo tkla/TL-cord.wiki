@@ -1,7 +1,7 @@
 ## 1. users
-| Column Name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| `id`            | integer   | not null, primary key     |
+| Column Name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
@@ -9,7 +9,38 @@
 | `nickname`        | string    |                           |
 | `avatar`          | string    |                           |
 | `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | notnull                   |
+| `updated_at`      | datetime  | not null                  |
+
 ## 2. servers
+| column name   | data types | details                       |
+|---------------|------------|-------------------------------|
+| `id          `| integer    | not null, primary key         |
+| `server_name `| string     | not null, indexed, unique     |
+| `author_id`   | integer    | not null, indexed, foreign key|
+| `created_at`  | datetime   | not null                      |
+| `updated_at`  | datetime   | not null                      |
+
 ## 3. channels
+| column name   | data types | details                  |
+|---------------|------------|--------------------------|
+| `id            `| integer    | not null, primary key    |
+| `server_id     `| integer    | not null, foreign key    |
+| `channel_name  `| string     | not null, unique: server |
+| `author_id     `| integer    | not null, foreign key    |
+| `voice_channel `| boolean    | not null                 |
+| `created_at`  | datetime  | not null                  |
+| `updated_at`  | datetime  | not null                  |
+
 ## 4. comments 
+| column name | data types | details                        |
+|-------------|------------|--------------------------------|
+| `id          `| integer    | not null, unique, primary key  |
+| `server_id   `| integer    | not null, indexed, foreign key |
+| `channel_id  `| integer    | not null, indexed, foreign key |
+| `author_id   `| integer    | not null, foreign key          |
+| `parent_id   `| integer    | foreign key                    |
+| `body        `| text       | not null                       |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+
