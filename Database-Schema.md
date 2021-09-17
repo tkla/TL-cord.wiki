@@ -20,6 +20,8 @@
 | `created_at`  | datetime   | not null                      |
 | `updated_at`  | datetime   | not null                      |
 
+Servers belong to one User.
+
 ## 3. channels
 | column name   | data types | details                  |
 |---------------|------------|--------------------------|
@@ -30,6 +32,9 @@
 | `voice_channel `| boolean    | not null                 |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
+
+Channels belong to servers.
+Channels belong to one author.
 
 ## 4. comments 
 | column name | data types | details                        |
@@ -43,4 +48,18 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+Comments belong to one author.
+Comments belong to one parent comment.
+Comments have many replies.
 
+## 5. user_servers 
+| column name | data types | details                                        |
+|-------------|------------|------------------------------------------------|
+| id          | integer    | not null, unique, primary key                  |
+| user_id     | integer    | not null, indexed, unique: server, foreign key |
+| server_id   | integer    | not null, indexed, foreign key                 |
+| admin       | boolean    | not null                                       |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+Users can join many servers.
