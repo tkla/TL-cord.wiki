@@ -1,6 +1,6 @@
 Welcome to the DiscordClone wiki.
 
-#Discord Proposal 
+# Discord Proposal 
 
 + [MVP List](https://github.com/tkla/DiscordClone/wiki/MVP-List)
 + [Database Schema](https://github.com/tkla/DiscordClone/wiki/Database-Schema)
