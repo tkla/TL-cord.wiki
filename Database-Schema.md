@@ -34,6 +34,7 @@ Servers belong to one User.
 | `updated_at`  | datetime  | not null                  |
 
 Channels belong to servers.
+
 Channels belong to one author.
 
 ## 4. comments 
@@ -49,7 +50,9 @@ Channels belong to one author.
 | `updated_at`      | datetime  | not null                  |
 
 Comments belong to one author.
+
 Comments belong to one parent comment.
+
 Comments have many replies.
 
 ## 5. user_servers 
