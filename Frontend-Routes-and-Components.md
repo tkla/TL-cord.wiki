@@ -1,6 +1,7 @@
 ## Welcome Screen
 * /
-  Main splash page containing links for signup/login.
+   
+   * Main splash page containing links for signup/login.
 
 ## Login screen
 * /login
