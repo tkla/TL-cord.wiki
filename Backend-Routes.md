@@ -16,8 +16,13 @@
    Register user and save to DB.
 
 ## `session`
-* POST /api/session Log in
-* DELETE /api/session Log out
+* POST /api/session 
+
+Log in
+
+* DELETE /api/session 
+
+Log out
 
 ## `server`
 * GET /api/servers
