@@ -15,3 +15,7 @@
 ## 5. Comments
 * Users can post comments to text channels of servers they belong to
 * Users can reply to others comments
+## 6. Live Messaging
+* Comments will reflect on the page in real time as the channel receives them.
+## 7. Voice Channels
+* Users can join voice channels and speak to others in that channel instead of through text.
