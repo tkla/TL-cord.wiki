@@ -45,6 +45,7 @@ Channels belong to one author.
 | `author_id   `| integer    | not null, foreign key          |
 | `parent_id   `| integer    | foreign key                    |
 | `body        `| text       | not null                       |
+| `original_body`| text       | not null                       |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
