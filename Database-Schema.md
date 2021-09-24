@@ -7,7 +7,6 @@
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `nickname`        | string    |                           |
-| `avatar`          | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
