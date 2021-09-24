@@ -65,3 +65,13 @@ Comments have many replies.
 | `updated_at`      | datetime  | not null                  |
 
 Users can join many servers.
+
+## 6. active_storage_attachments
+## 5. user_servers 
+
+| column name | data types | details                                        |
+|-------------|------------|------------------------------------------------|
+| id          | integer    | not null, unique, primary key
+| record_id          | integer    | not null, foreign key                  |
+| blob_id            | integer    | not null, foreign key                  |
+| record_type        | string     | not null,                 |
