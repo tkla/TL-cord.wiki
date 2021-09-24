@@ -10,7 +10,7 @@
                         allChannels: [1, 2],
                     },
                     2: {
-                        id: 3,
+                        id: 2,
                         name: "Hololive"
                         authorId: 5,
                         allUsers: [5, 64],
