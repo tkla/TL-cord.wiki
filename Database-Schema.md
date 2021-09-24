@@ -57,10 +57,10 @@ Comments have many replies.
 ## 5. user_servers 
 | column name | data types | details                                        |
 |-------------|------------|------------------------------------------------|
-| id          | integer    | not null, unique, primary key                  |
-| user_id     | integer    | not null, indexed, unique: server, foreign key |
-| server_id   | integer    | not null, indexed, foreign key                 |
-| admin       | boolean    | not null                                       |
+| `id          `| integer    | not null, unique, primary key                  |
+| `user_id     `| integer    | not null, indexed, unique: server, foreign key |
+| `server_id   `| integer    | not null, indexed, foreign key                 |
+| `admin       `| boolean    | not null                                       |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -71,7 +71,7 @@ Users can join many servers.
 
 | column name | data types | details                                        |
 |-------------|------------|------------------------------------------------|
-| id          | integer    | not null, unique, primary key
-| record_id          | integer    | not null, foreign key                  |
-| blob_id            | integer    | not null, foreign key                  |
-| record_type        | string     | not null,                 |
+| `id          `| integer    | not null, unique, primary key
+| `record_id          `| integer    | not null, foreign key                  |
+| `blob_id            `| integer    | not null, foreign key                  |
+| `record_type        `| string     | not null,                 |
