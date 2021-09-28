@@ -125,10 +125,10 @@
             modal: true/false
         },
         
-        errors: {
-            login: ["Incorrect username/password combination"],
-            access: ["You do not have permission to do that. Please contact your server admin."]
-        },
+        errors: [
+            "Incorrect username/password combination",
+            "You do not have permission to do that. Please contact your server admin."
+        ],
         
         session: { currentUserId: 64 }
     }
