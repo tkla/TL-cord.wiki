@@ -68,7 +68,6 @@ Comments have many replies.
 Users can join many servers.
 
 ## 6. active_storage_attachments
-## 5. user_servers 
 
 | column name | data types | details                                        |
 |-------------|------------|------------------------------------------------|
