@@ -14,7 +14,7 @@
 | column name   | data types | details                       |
 |---------------|------------|-------------------------------|
 | `id          `| integer    | not null, primary key         |
-| `server_name `| string     | not null, indexed, unique     |
+| `name`        | string     | not null, indexed, unique     |
 | `author_id`   | integer    | not null, indexed, foreign key|
 | `created_at`  | datetime   | not null                      |
 | `updated_at`  | datetime   | not null                      |
