@@ -26,11 +26,11 @@ Servers belong to one User.
 |---------------|------------|--------------------------|
 | `id            `| integer    | not null, primary key    |
 | `server_id     `| integer    | not null, foreign key    |
-| `channel_name  `| string     | not null, unique: server |
-| `author_id     `| integer    | not null, foreign key    |
-| `voice_channel `| boolean    | not null                 |
-| `created_at`  | datetime  | not null                  |
-| `updated_at`  | datetime  | not null                  |
+| `name`          | string     | not null, unique: server |
+| `author_id`     | integer    | not null, foreign key    |
+| `voice_channel` | boolean    | not null                 |
+| `created_at`    | datetime  | not null                  |
+| `updated_at`    | datetime  | not null                  |
 
 Channels belong to servers.
 
