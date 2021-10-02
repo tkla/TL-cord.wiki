@@ -36,7 +36,7 @@ Channels belong to servers.
 
 Channels belong to one author.
 
-## 4. comments 
+## 4. posts 
 | column name | data types | details                        |
 |-------------|------------|--------------------------------|
 | `id          `| integer    | not null, unique, primary key  |
