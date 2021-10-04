@@ -16,8 +16,7 @@
                      allUsers: [5, 64],
                      allChannels: [3],
                   }
-            },
-            allIds :[1, 2]
+            }
          },
             
          channels: {
