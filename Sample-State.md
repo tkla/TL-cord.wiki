@@ -96,19 +96,22 @@
                      id: 5,
                      username: "Gold5Pro#5",
                      nickname: "Diamond1Pro",
-                     avatar_url: "/diamond_border.jpg"
+                     avatar_url: "/diamond_border.jpg",
+                     all_servers: [1, 2]
                   },
                   10: {
                      id: 10,
                      username: "SpeedRunMid#10",
                      nickname: "SpeedRunMid",
                      avatar_url: "/breakfast.jpg"
+                     all_servers: [1]
                   },
                   64: {
                      id: 64,
                      username: "JohnSmith#64",
                      nickname: "FUBUKI_4LYFE",
                      avatar_url: "/shirakami.jpg"
+                     all_servers: [2]
                   }
                   
             }
