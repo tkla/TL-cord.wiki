@@ -90,7 +90,6 @@
          }
          
          users: {
-            byId: {
                   5: {
                      id: 5,
                      username: "Gold5Pro#5",
@@ -114,7 +113,6 @@
                   }
                   
             }
-            allIds: [5, 10, 64]
          }
 
 
