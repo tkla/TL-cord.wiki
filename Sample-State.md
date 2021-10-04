@@ -20,7 +20,6 @@
          },
             
          channels: {
-            byId:{
                   1: {
                      id: 1,
                      serverId: 1,
@@ -47,9 +46,7 @@
                      posts: [3],
                      isVoice: false,
                      currentUsers: []
-                  },
-            }
-            allIds: [1, 2, 3]
+                  }
          },
          
          posts: {
