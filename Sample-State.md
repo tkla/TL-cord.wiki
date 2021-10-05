@@ -26,7 +26,7 @@
                      name: "General Chat",
                      authorId: 64,
                      posts: [1, 2],
-                     isVoice: false,
+                     voice_channel: false,
                      currentUsers: []
                   },
                   2: {
@@ -35,7 +35,7 @@
                      name: "League Voice Chat",
                      authorId: 5,
                      posts: [],
-                     isVoice: true,
+                     voice_channel: true,
                      currentUsers: [5, 10]
                   },
                   3: {
@@ -44,7 +44,7 @@
                      name: "General Chat",
                      authorId: 64,
                      posts: [3],
-                     isVoice: false,
+                     voice_channel: false,
                      currentUsers: []
                   }
          },
