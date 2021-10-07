@@ -1,48 +1,46 @@
     {
       entities: {
          servers: {
-            byId: {
                   1: {
                      id: 1,
                      name: "League of Legends",
-                     authorId: 64,
+                     author_id: 64,
                      allUsers: [5, 10, 64],
                      allChannels: [1, 2],
                   },
                   2: {
                      id: 2,
                      name: "Hololive"
-                     authorId: 5,
+                     author_id: 5,
                      allUsers: [5, 64],
                      allChannels: [3],
                   }
-            }
          },
             
          channels: {
                   1: {
                      id: 1,
-                     serverId: 1,
+                     server_id: 1,
                      name: "General Chat",
-                     authorId: 64,
+                     author_id: 64,
                      posts: [1, 2],
                      voice_channel: false,
                      currentUsers: []
                   },
                   2: {
                      id: 2,
-                     serverId: 1,
+                     server_id: 1,
                      name: "League Voice Chat",
-                     authorId: 5,
+                     author_id: 5,
                      posts: [],
                      voice_channel: true,
                      currentUsers: [5, 10]
                   },
                   3: {
                      id: 3,
-                     serverId: 2,
+                     server_id: 2,
                      name: "General Chat",
-                     authorId: 64,
+                     author_id: 64,
                      posts: [3],
                      voice_channel: false,
                      currentUsers: []
@@ -53,23 +51,23 @@
             byId:{
                   1: {
                      id: 1,
-                     channelId: 1,
-                     authorId: 5,
-                     parentId: null,
+                     channel_id: 1,
+                     author_id: 5,
+                     parent_id: null,
                      body: "You are wrong and here is my 17 page thesis on AD Sona..."
                   },
                   2: {
                      id: 2,
-                     channelId: 1,
-                     authorId: 10,
-                     parentId: 1,
+                     channel_id: 1,
+                     author_id: 10,
+                     parent_id: 1,
                      body: "Amazing brother, I was wrong after all."
                   },
                   3: {
                      id: 3,
-                     channelId: 3,
-                     authorId: 64,
-                     parentId: null,
+                     channel_id: 3,
+                     author_id: 64,
+                     parent_id: null,
                      body:  "Glasses are really versatile. First, you can have glasses-wearing girls take them off and suddenly become beautiful, 
                               or have girls wearing glasses flashing those cute grins, or have girls stealing the protagonist's glasses and putting them on like, 
                               "Haha, got your glasses!' That's just way too cute! Also, boys with glasses! 
@@ -83,7 +81,7 @@
                               Don't. You. Think. We. Really. Need. To. Officially. Give. Everyone. Glasses?"
                   },
             }
-            allIds: [1, 2, 3]
+            currentChannelId: 1
          }
          
          users: {
@@ -92,7 +90,7 @@
                      username: "Gold5Pro#5",
                      nickname: "Diamond1Pro",
                      avatar_url: "/diamond_border.jpg",
-                     all_servers: [1, 2]
+                     allServers: [1, 2]
                   },
                   10: {
                      id: 10,
@@ -118,7 +116,6 @@
       },
       
       ui: {
-         loading: true/false,
          modal: true/false
       },
       
