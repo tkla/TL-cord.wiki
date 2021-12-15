@@ -1,6 +1,6 @@
 Welcome to the DiscordClone wiki. 
 
-https://discord-tkla.herokuapp.com/
+http://tl-cord.herokuapp.com/#/
 
 # Discord Proposal 
 
